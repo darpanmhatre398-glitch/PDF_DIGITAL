@@ -1,0 +1,178 @@
+{
+	"generatedAt": "2026-05-08T12:00:00.000Z",
+	"defaultMagazineId": "sop",
+	"magazines": [
+		{
+			"id": "sop",
+			"title": "SOP",
+			"fileName": "SOP.pdf",
+			"url": "/SOP.pdf",
+			"pageCount": 249,
+			"toc": [
+				{
+					"title": "01. Safety",
+					"page": 1,
+					"children": [
+						{
+							"title": "1.1 Accident-Free Workplace",
+							"page": 3
+						},
+						{
+							"title": "1.2 Safety During Trials at Ranges",
+							"page": 11
+						}
+					]
+				},
+				{
+					"title": "02. Processes and Responsibility",
+					"page": 33,
+					"children": [
+						{
+							"title": "2.1 Processes and Responsibility for Activities",
+							"page": 35
+						}
+					]
+				},
+				{
+					"title": "03. Marketing & BD",
+					"page": 43,
+					"children": [
+						{
+							"title": "3.1 Standard Operating Procedure For Marketing & BD",
+							"page": 45
+						}
+					]
+				},
+				{
+					"title": "04. Design",
+					"page": 57,
+					"children": [
+						{
+							"title": "4.1 D&DC",
+							"page": 59
+						},
+						{
+							"title": "4.2 Spare Orders",
+							"page": 63
+						},
+						{
+							"title": "4.3 Design Inputs of APMS",
+							"page": 69
+						},
+						{
+							"title": "4.4 Design Inputs of Switchboard Refurbishment",
+							"page": 75
+						}
+					]
+				},
+				{
+					"title": "05. Naval",
+					"page": 83,
+					"children": [
+						{
+							"title": "5.1 Guidelines - Hydraulic System Repair & Maintenance",
+							"page": 85
+						},
+						{
+							"title": "5.2 Bow Sonar Dome",
+							"page": 103
+						},
+						{
+							"title": "5.3 NGHHTS - Rail Assemblies, AFT & FWD End Modules",
+							"page": 113
+						},
+						{
+							"title": "5.4 Brahmos System",
+							"page": 129
+						},
+						{
+							"title": "5.5 Installation of TBS & IS for TCIL System",
+							"page": 137
+						},
+						{
+							"title": "5.6 Alignment of VLSRSAM Onboard R Class Ships",
+							"page": 147
+						},
+						{
+							"title": "5.7 SHTIL System",
+							"page": 157
+						}
+					]
+				},
+				{
+					"title": "06. Land",
+					"page": 165,
+					"children": [
+						{
+							"title": "6.1 CAMC - 3D CAR",
+							"page": 167
+						},
+						{
+							"title": "6.2 CAMC - RMM",
+							"page": 175
+						},
+						{
+							"title": "6.3 JRI Of TGS",
+							"page": 183
+						},
+						{
+							"title": "6.4 Pinaka Proof Firing & JRI",
+							"page": 189
+						},
+						{
+							"title": "6.5 Modular Bridge 46M",
+							"page": 203
+						}
+					]
+				},
+				{
+					"title": "07. Documentation",
+					"page": 223,
+					"children": [
+						{
+							"title": "7.1 Generation of Technical Literature Deliverables for Contract",
+							"page": 225
+						},
+						{
+							"title": "7.2 CBT",
+							"page": 232,
+							"children": [
+								{
+									"title": "7.2.1 Generation of Computer Based Training (CBT) Deliverables for Contract",
+									"page": 233
+								}
+							]
+						},
+						{
+							"title": "7.3 Interactive Electronic Technical Manuals (IETMs)",
+							"page": 238,
+							"children": [
+								{
+									"title": "7.3.1 Generation of IETM Deliverables for Contract",
+									"page": 239
+								}
+							]
+						}
+					]
+				},
+				{
+					"title": "08. Training",
+					"page": 243,
+					"children": [
+						{
+							"title": "8.1 Selection of Training Faculty for conduct of Class-room Sessions for User and Maintainer Training Programmes",
+							"page": 245
+						},
+						{
+							"title": "8.2 Conduct of End User / Customer Training Program Deliverables for Contract",
+							"page": 249
+						}
+					]
+				}
+			],
+			"textIndex": [],
+			"linkIndex": [],
+			"generatedAt": ""
+		}
+	]
+}

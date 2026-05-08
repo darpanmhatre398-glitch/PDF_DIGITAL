@@ -1,0 +1,9 @@
+services:
+  magazine-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: version1-magazine-app:latest
+    ports:
+      - "8080:80"
+    restart: unless-stopped

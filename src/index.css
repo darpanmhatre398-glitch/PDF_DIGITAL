@@ -1,0 +1,266 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 16% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 16% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 16% 12%;
+    --primary: 220 100% 60%; /* A blue for primary actions */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+    --radius: 0.5rem; /* default border radius */
+
+    /* Magazine palette */
+    --magazine-bg: var(--background); /* Map to standard background */
+    --magazine-page: var(--card); /* Map to standard card background */
+    --magazine-text: var(--foreground); /* Map to standard foreground */
+  }
+
+  .dark {
+    --background: 220 12% 6%;
+    --foreground: 0 0% 96%;
+    --card: 220 12% 10%;
+    --card-foreground: 0 0% 96%;
+    --popover: 220 12% 6%;
+    --popover-foreground: 0 0% 96%;
+    --primary: 210 100% 70%; /* Lighter blue for dark theme */
+    --primary-foreground: 220 16% 12%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 96.1%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 96.1%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+
+    /* Magazine palette (map to dark theme standard colors) */
+    --magazine-bg: var(--background);
+    --magazine-page: var(--card);
+    --magazine-text: var(--foreground);
+  }
+  
+  body {
+    @apply bg-background text-foreground overflow-hidden;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+@layer components {
+  /* CORE LAYOUT: Center the Book */
+  .magazine-layout-container {
+    @apply fixed inset-0 flex items-center justify-center overflow-hidden;
+    box-sizing: border-box;
+    padding: 1rem 5.75rem 1rem 1rem;
+    background:
+      linear-gradient(135deg, hsl(220 18% 97%) 0%, hsl(210 22% 94%) 45%, hsl(0 0% 100%) 100%);
+    transition: padding 260ms ease;
+  }
+
+  /* Wrapper for the FlipBook */
+  .book-wrapper {
+    @apply relative flex items-center justify-center;
+    /* Aspect ratio for A4 Spread (2 * 210mm / 297mm) approx 1.414 */
+    aspect-ratio: 1.414; 
+    height: min(calc(100dvh - 2rem), calc((100vw - 7.5rem) / 1.414));
+    max-height: 1123px;
+    min-height: 0;
+    width: auto;
+    max-width: calc(100vw - 7.5rem);
+    border-radius: 2px;
+    box-shadow:
+      0 30px 80px rgba(15, 23, 42, 0.22),
+      0 4px 18px rgba(15, 23, 42, 0.12);
+    transition: height 260ms ease, max-width 260ms ease, transform 260ms ease;
+  }
+
+  .magazine-layout-container.toc-open {
+    padding-left: 25rem;
+  }
+
+  .magazine-layout-container.toc-open .book-wrapper {
+    height: min(calc(100dvh - 2rem), calc((100vw - 31.5rem) / 1.414));
+    max-width: calc(100vw - 31.5rem);
+  }
+
+  .magazine-layout-container.fullscreen-mode {
+    padding: 0.75rem;
+  }
+
+  .magazine-layout-container.fullscreen-mode .book-wrapper {
+    height: min(calc(100dvh - 1.5rem), calc((100vw - 1.5rem) / 1.414));
+    max-width: calc(100vw - 1.5rem);
+  }
+
+  .magazine-layout-container.fullscreen-mode.toc-open {
+    padding-left: 24.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .magazine-layout-container.fullscreen-mode.toc-open .book-wrapper {
+    height: min(calc(100dvh - 1.5rem), calc((100vw - 25.5rem) / 1.414));
+    max-width: calc(100vw - 25.5rem);
+  }
+
+  /* STRICT FLIPBOOK RESETS */
+  .magazine-flipbook {
+    /* The library sets width/height, we just ensure no overflow */
+    overflow: visible !important; 
+  }
+
+  .stf__wrapper {
+    margin: 0 auto !important;
+  }
+
+  /* PAGE CONTAINER STYLING */
+  .stf__item, .stf__block, .page {
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    background-color: white;
+    overflow: hidden !important;
+    /* Force hardware acceleration */
+    transform: translateZ(0); 
+    backface-visibility: hidden;
+  }
+
+  /* ELIMINATE SPINE GAP */
+  /* Ensure the page divs touch exactly */
+  .stf__item {
+    box-shadow: none !important; /* Remove individual page shadows that create gaps */
+  }
+
+  /* SEAMLESS SPINE SHADOW overlay */
+  .spine-shadow-overlay {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 80px; /* Width of the gradient */
+    transform: translateX(-50%);
+    background: linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0,0,0,0.05) 40%,
+      rgba(0,0,0,0.2) 50%,
+      rgba(0,0,0,0.05) 60%,
+      transparent 100%
+    );
+    z-index: 60; /* Above text layer */
+    pointer-events: none;
+    mix-blend-mode: multiply;
+  }
+  
+  .dark .spine-shadow-overlay {
+    mix-blend-mode: normal;
+    background: linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0,0,0,0.4) 40%,
+      rgba(0,0,0,0.8) 50%,
+      rgba(0,0,0,0.4) 60%,
+      transparent 100%
+    );
+  }
+
+  /* TEXT SELECTION LAYER */
+  .textLayer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    overflow: hidden;
+    opacity: 1;
+    line-height: 1.0;
+    transform-origin: 0 0;
+    z-index: 50;
+    mix-blend-mode: multiply;
+    pointer-events: auto !important; /* Critical for selection */
+    user-select: text !important;
+    cursor: text;
+  }
+
+  .textLayer span {
+    color: transparent;
+    position: absolute;
+    white-space: pre;
+    cursor: text;
+    transform-origin: 0% 0%;
+  }
+  
+  .textLayer ::selection {
+    background: rgba(0, 0, 255, 0.2);
+    color: transparent;
+  }
+
+  /* Canvas (Visuals) */
+  .page-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensure visual fill */
+  }
+
+  .dark .magazine-layout-container {
+    background:
+      linear-gradient(135deg, hsl(220 16% 7%) 0%, hsl(220 12% 10%) 55%, hsl(220 10% 6%) 100%);
+  }
+
+  .sepia-mode.magazine-layout-container {
+    background:
+      linear-gradient(135deg, hsl(42 22% 95%) 0%, hsl(38 20% 91%) 55%, hsl(0 0% 100%) 100%);
+  }
+
+  @media (max-width: 1023px) {
+    .magazine-layout-container,
+    .magazine-layout-container.toc-open {
+      padding: 0.75rem 0.75rem 5.75rem;
+    }
+
+    .book-wrapper,
+    .magazine-layout-container.toc-open .book-wrapper {
+      height: min(calc(100dvh - 6.75rem), calc((100vw - 1.5rem) * 1.414));
+      max-width: calc(100vw - 1.5rem);
+      max-height: calc(100dvh - 6.75rem);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .magazine-layout-container,
+    .magazine-layout-container.toc-open {
+      padding: 0.5rem 0.5rem 5.25rem;
+    }
+
+    .book-wrapper,
+    .magazine-layout-container.toc-open .book-wrapper {
+      height: min(calc(100dvh - 5.75rem), calc((100vw - 1rem) * 1.414));
+      max-width: calc(100vw - 1rem);
+      max-height: calc(100dvh - 5.75rem);
+      box-shadow: 0 18px 48px rgba(15, 23, 42, 0.2);
+    }
+
+    .spine-shadow-overlay {
+      display: none;
+    }
+  }
+}

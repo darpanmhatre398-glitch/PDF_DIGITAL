@@ -1,0 +1,818 @@
+[
+  {
+    "page": 1,
+    "candidates": []
+  },
+  {
+    "page": 2,
+    "candidates": [
+      {
+        "size": 25.0,
+        "text": "CONTENTS",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          109.85910034179688,
+          131.74957275390625,
+          234.88412475585938,
+          161.37457275390625
+        ]
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "candidates": [
+      {
+        "size": 28.0,
+        "text": "Editorial",
+        "font": "Mistral",
+        "bbox": [
+          85.1227035522461,
+          133.49708557128906,
+          166.5886993408203,
+          168.13308715820312
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "AI & You: When Technology Becomes Personal",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.1227035522461,
+          183.80140686035156,
+          508.0025939941406,
+          207.50140380859375
+        ]
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "From Algorithms to Advantage: The Emergence",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          111.21907043457031,
+          526.7373046875,
+          134.9190673828125
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "of AI and Its Transformational Role in Defence",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          135.2190704345703,
+          506.89923095703125,
+          158.9190673828125
+        ]
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "candidates": []
+  },
+  {
+    "page": 6,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "From Hours to Minutes: How AI is",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          109.26087951660156,
+          397.7591857910156,
+          132.96087646484375
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "Supercharging Material Quality",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          133.26087951660156,
+          372.6393737792969,
+          156.96087646484375
+        ]
+      }
+    ]
+  },
+  {
+    "page": 7,
+    "candidates": []
+  },
+  {
+    "page": 8,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "Learning, Experimenting, Transforming: My AI",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          84.95600128173828,
+          109.26087951660156,
+          512.7557373046875,
+          132.96087646484375
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "Journey",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          84.95600128173828,
+          133.26087951660156,
+          157.09600830078125,
+          156.96087646484375
+        ]
+      }
+    ]
+  },
+  {
+    "page": 9,
+    "candidates": []
+  },
+  {
+    "page": 10,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "From 2D Planning to Intelligent Spaces: Digital",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          115.18617248535156,
+          515.9591674804688,
+          138.88616943359375
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "Twin in Action at L&T PES",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          139.18617248535156,
+          317.6993408203125,
+          162.88616943359375
+        ]
+      }
+    ]
+  },
+  {
+    "page": 11,
+    "candidates": []
+  },
+  {
+    "page": 12,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "Still Thinking or Just Asking AI?",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          84.95600128173828,
+          109.26087951660156,
+          371.9559326171875,
+          132.96087646484375
+        ]
+      }
+    ]
+  },
+  {
+    "page": 13,
+    "candidates": []
+  },
+  {
+    "page": 14,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "Customer-Centric Quality Strategy Enables Early",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.66470336914062,
+          109.26087951660156,
+          527.3446655273438,
+          132.96087646484375
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "Delivery of Military Bridging System",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.66470336914062,
+          133.26087951660156,
+          413.1845703125,
+          156.96087646484375
+        ]
+      }
+    ]
+  },
+  {
+    "page": 15,
+    "candidates": []
+  },
+  {
+    "page": 16,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "Shaping the Future of Naval Leadership: Launch",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          111.01771545410156,
+          528.3592529296875,
+          134.71771240234375
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "of India’s First Naval Training Ship by L&T",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          135.01771545410156,
+          465.2792663574219,
+          158.71771240234375
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "Shipbuilding",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          159.01771545410156,
+          200.61932373046875,
+          182.71771240234375
+        ]
+      }
+    ]
+  },
+  {
+    "page": 17,
+    "candidates": []
+  },
+  {
+    "page": 18,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "iSTaR Proto Lab: Powering the Future of",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          111.01771545410156,
+          456.05718994140625,
+          134.71771240234375
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "Innovation at IITB Aspire Research Park",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          135.01771545410156,
+          441.9992980957031,
+          158.71771240234375
+        ]
+      }
+    ]
+  },
+  {
+    "page": 19,
+    "candidates": []
+  },
+  {
+    "page": 20,
+    "candidates": []
+  },
+  {
+    "page": 21,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "Digital Transformation of the L&T Feeder Shop:",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03939819335938,
+          107.02357482910156,
+          522.4593505859375,
+          130.72357177734375
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "Foundation for a Smart Future Abstract",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03939819335938,
+          131.02357482910156,
+          445.4793701171875,
+          154.72357177734375
+        ]
+      }
+    ]
+  },
+  {
+    "page": 22,
+    "candidates": []
+  },
+  {
+    "page": 23,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "Celebrating HR Excellence at L&T PES IC",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03939819335938,
+          107.02357482910156,
+          446.4394226074219,
+          130.72357177734375
+        ]
+      }
+    ]
+  },
+  {
+    "page": 24,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "Embedding the Culture Charter Across the",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          107.02357482910156,
+          477.3191833496094,
+          130.72357177734375
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "Organization",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          131.02357482910156,
+          206.19931030273438,
+          154.72357177734375
+        ]
+      }
+    ]
+  },
+  {
+    "page": 25,
+    "candidates": []
+  },
+  {
+    "page": 26,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "Powering Performance: Successful Delivery of",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.08100128173828,
+          108.17420959472656,
+          505.4588623046875,
+          131.87420654296875
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "600 HP Integrated Powerpack System",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.08100128173828,
+          132.17420959472656,
+          425.260986328125,
+          155.87420654296875
+        ]
+      }
+    ]
+  },
+  {
+    "page": 27,
+    "candidates": []
+  },
+  {
+    "page": 28,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "Journey of Mounted Gun System",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          84.91439819335938,
+          109.26087951660156,
+          384.89434814453125,
+          132.96087646484375
+        ]
+      }
+    ]
+  },
+  {
+    "page": 29,
+    "candidates": []
+  },
+  {
+    "page": 30,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "Modernizing Automation: Successful PLC",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.74800109863281,
+          114.41041564941406,
+          465.0478515625,
+          138.11041259765625
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "Upgrade of STS Trolley T-84",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.74800109863281,
+          138.41041564941406,
+          335.44805908203125,
+          162.11041259765625
+        ]
+      }
+    ]
+  },
+  {
+    "page": 31,
+    "candidates": []
+  },
+  {
+    "page": 32,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "L&T Electronic Products & Systems (LTEPS):",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          84.95600128173828,
+          112.88020324707031,
+          466.4161682128906,
+          136.5802001953125
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "Engineering India’s Intelligent Electronics Future",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          84.95600128173828,
+          136.8802032470703,
+          516.59619140625,
+          160.5802001953125
+        ]
+      }
+    ]
+  },
+  {
+    "page": 33,
+    "candidates": []
+  },
+  {
+    "page": 34,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "Precision in Action: Painting the Ship-lift",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          111.21907043457031,
+          458.5792236328125,
+          134.9190673828125
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "Platform at L&T Shipbuilding",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          135.2190704345703,
+          349.69927978515625,
+          158.9190673828125
+        ]
+      }
+    ]
+  },
+  {
+    "page": 35,
+    "candidates": []
+  },
+  {
+    "page": 36,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "Cost Saving Through Switchboard",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          111.21907043457031,
+          399.0592346191406,
+          134.9190673828125
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "Watchkeeping Optimization",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03929901123047,
+          135.2190704345703,
+          344.3792724609375,
+          158.9190673828125
+        ]
+      }
+    ]
+  },
+  {
+    "page": 37,
+    "candidates": []
+  },
+  {
+    "page": 38,
+    "candidates": []
+  },
+  {
+    "page": 39,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "Shipbuilding Innovation: A Story of Ingenuity",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          84.95600128173828,
+          109.26087951660156,
+          505.0958557128906,
+          132.96087646484375
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "and Teamwork",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          84.95600128173828,
+          133.26087951660156,
+          221.31600952148438,
+          156.96087646484375
+        ]
+      }
+    ]
+  },
+  {
+    "page": 40,
+    "candidates": []
+  },
+  {
+    "page": 41,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "A Moment of Pride: PES IC Shines at HR",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          84.95600128173828,
+          109.26087951660156,
+          449.8739318847656,
+          132.96087646484375
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "Conclave 2025",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          84.95600128173828,
+          133.26087951660156,
+          215.93600463867188,
+          156.96087646484375
+        ]
+      }
+    ]
+  },
+  {
+    "page": 42,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "The Gratitude Journal",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          204.47540283203125,
+          116.34736633300781,
+          404.97528076171875,
+          140.04736328125
+        ]
+      }
+    ]
+  },
+  {
+    "page": 43,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "The Gratitude Journal",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          204.39210510253906,
+          116.34736633300781,
+          404.89202880859375,
+          140.04736328125
+        ]
+      }
+    ]
+  },
+  {
+    "page": 44,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "Where Passion Meets Team Spirit: My DPL",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          84.95600128173828,
+          109.26087951660156,
+          471.5559997558594,
+          132.96087646484375
+        ]
+      },
+      {
+        "size": 20.0,
+        "text": "Journey",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          84.95600128173828,
+          133.26087951660156,
+          157.09600830078125,
+          156.96087646484375
+        ]
+      }
+    ]
+  },
+  {
+    "page": 45,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "The 48 hour Challenge!",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          84.33070373535156,
+          382.2137756347656,
+          299.0907287597656,
+          405.9137878417969
+        ]
+      }
+    ]
+  },
+  {
+    "page": 46,
+    "candidates": []
+  },
+  {
+    "page": 47,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "L&T’s QuizWiz – The Road to the Finals",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.03939819335938,
+          108.83570861816406,
+          438.8593444824219,
+          132.53570556640625
+        ]
+      }
+    ]
+  },
+  {
+    "page": 48,
+    "candidates": []
+  },
+  {
+    "page": 49,
+    "candidates": [
+      {
+        "size": 20.0,
+        "text": "From Screens to Steel",
+        "font": "FrutigerLTPro-Roman",
+        "bbox": [
+          85.3104019165039,
+          107.98420715332031,
+          280.2504577636719,
+          131.6842041015625
+        ]
+      }
+    ]
+  },
+  {
+    "page": 50,
+    "candidates": []
+  },
+  {
+    "page": 51,
+    "candidates": []
+  },
+  {
+    "page": 52,
+    "candidates": []
+  },
+  {
+    "page": 53,
+    "candidates": [
+      {
+        "size": 21.447799682617188,
+        "text": "कल्पना",
+        "font": "Mangal-Bold",
+        "bbox": [
+          238.33900451660156,
+          138.21243286132812,
+          300.4303894042969,
+          175.89620971679688
+        ]
+      },
+      {
+        "size": 21.447799682617188,
+        "text": "से",
+        "font": "Mangal-Bold",
+        "bbox": [
+          305.1642150878906,
+          138.21243286132812,
+          320.82110595703125,
+          175.89620971679688
+        ]
+      },
+      {
+        "size": 21.447799682617188,
+        "text": "साकार",
+        "font": "Mangal-Bold",
+        "bbox": [
+          325.6315002441406,
+          138.21243286132812,
+          379.2510070800781,
+          175.89620971679688
+        ]
+      },
+      {
+        "size": 21.447799682617188,
+        "text": "तक",
+        "font": "Mangal-Bold",
+        "bbox": [
+          384.09210205078125,
+          138.21243286132812,
+          415.08416748046875,
+          175.89620971679688
+        ]
+      },
+      {
+        "size": 21.447799682617188,
+        "text": "MGS:",
+        "font": "Cambria-Bold",
+        "bbox": [
+          184.53970336914062,
+          143.29556274414062,
+          238.26644897460938,
+          172.16429138183594
+        ]
+      },
+      {
+        "size": 21.447799682617188,
+        "text": "!",
+        "font": "Cambria-Bold",
+        "bbox": [
+          415.1199035644531,
+          143.29556274414062,
+          422.304931640625,
+          172.16429138183594
+        ]
+      }
+    ]
+  },
+  {
+    "page": 54,
+    "candidates": []
+  }
+]
